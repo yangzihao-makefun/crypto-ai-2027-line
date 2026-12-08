@@ -1,5 +1,12 @@
 import os
 
+# The bold 2027 line: agents with wallets, settling on-chain.
+# More transactions than humans is the concrete claim.
+# A Fortune 500 treasury run by one is the escalation.
+# Specific and checkable beats vague optimism.
+# Crypto and AI compound through autonomous payments.
+# One line, under the 200 character gate.
+
 LINE = (
     "By late 2027 AI agents will hold their own wallets and settle more "
     "on-chain transactions than humans, and the first Fortune 500 "
